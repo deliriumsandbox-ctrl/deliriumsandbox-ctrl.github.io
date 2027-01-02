@@ -4,301 +4,181 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title data-t="title">Delirium - воксельне виживання</title>
-  <meta name="description" data-t-content="description" content="Воксельне виживання: трохи Terraria, трохи Minecraft і багато сянься. Альфа для Windows, безкоштовно.">
-  <meta name="theme-color" content="#0b1f26">
+  <meta name="description" data-t-content="description" content="Воксельне виживання для Windows. Безкоштовно.">
+  <meta name="theme-color" content="#14111b">
   <meta property="og:type" content="website">
   <meta property="og:title" data-t-content="title" content="Delirium - воксельне виживання">
-  <meta property="og:description" data-t-content="description" content="Воксельне виживання: трохи Terraria, трохи Minecraft і багато сянься. Альфа для Windows, безкоштовно.">
+  <meta property="og:description" data-t-content="description" content="Воксельне виживання для Windows. Безкоштовно.">
   <meta property="og:image" content="https://delirium.here/img/share.jpg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
+  <link rel="canonical" href="https://delirium.here/">
   <link rel="icon" href="img/favicon.png">
-  <link rel="preload" href="fonts/Forum.woff" as="font" type="font/woff" crossorigin>
   <link rel="preload" href="fonts/Rubik.woff" as="font" type="font/woff" crossorigin>
   <link rel="stylesheet" href="style.css">
   <script defer src="texts.js"></script>
+  <script defer src="devlogs.js"></script>
   <script defer src="main.js"></script>
+  <script async src="https://gc.zgo.at/count.v5.js" data-goatcounter="https://delirium.goatcounter.com/count" crossorigin="anonymous" integrity="sha384-atnOLvQb9t+jTSipvd75X2yginT4PjVbqDdlJAmxMm+wYElFmeR6EmLP5bYeoRVQ"></script>
 </head>
-<body id="top">
-  <svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-    <symbol id="pagoda" viewBox="0 0 48 48">
-      <path fill="currentColor" d="M23 1h2v5h2v3h-6V6h2zM20 10h8v2h4v2h5v-2h2v5h-3v2H12v-2H9v-5h2v2h5v-2h4zm-4 10h3v4h10v-4h3v5h4v2h6v-3h2v5h-3v2H7v-2H4v-5h2v3h6v-2h4zm-5 12h3v8h5v-8h2v8h6v-8h2v8h5v-8h3v8h3v2h3v2H5v-2h3v-2h3z"/>
-      <path fill="#39c7a5" d="M24 19l3 2.5-3 2.5-3-2.5z"/>
-    </symbol>
-    <symbol id="save" viewBox="0 0 24 24">
-      <path fill="none" stroke="currentColor" stroke-width="2" d="M12 2v14m-6-6 6 6 6-6M3 15v6h18v-6"/>
-    </symbol>
-    <symbol id="windows" viewBox="0 0 24 24">
-      <path fill="currentColor" d="M1 4l9-1.3V11H1zm10.5-1.5L23 1v10H11.5zM1 12.5h9v8.7L1 20zm10.5 0H23V23l-11.5-1.6z"/>
-    </symbol>
-    <symbol id="play" viewBox="0 0 24 24">
-      <path fill="currentColor" d="M5 2l16 10L5 22z"/>
-    </symbol>
-    <symbol id="jewel" viewBox="0 0 98 26">
-      <g fill="none" stroke="currentColor">
-        <path d="M0 13h23v-3h8l8 8h-8l-5-5M98 13H75v-3h-8l-8 8h8l5-5M37 13 49 1l12 12-12 12z"/>
-        <path d="M32 6h6l6 6M66 6h-6l-6 6"/>
-      </g>
-      <path fill="#39c7a5" d="M43 13l6-7 6 7-6 7z"/>
-      <path fill="#b4f4da" d="M43 13l6-7v7z"/>
-      <path fill="currentColor" d="M11 13l3-3 3 3-3 3zm70 0 3-3 3 3-3 3z"/>
-    </symbol>
-    <symbol id="corner" viewBox="0 0 84 84">
-      <path stroke="currentColor" fill="none" d="M1 84V26h5V15h9V6h11V1h58M1 18V1h17M9 45V24h6v-4h5v-5h4V9h21"/>
-      <path fill="currentColor" d="M2 7l5-5 5 5-5 5zm-1 55 3 4-3 4zm61-61 4 3 4-3zM18 18h6v6h-6z"/>
-    </symbol>
-    <symbol id="house" viewBox="0 0 32 32">
-      <path d="M2 15h4v-4h4V7h4V3h4v4h4v4h4v4h4M6 17v11h7v-8h6v8h7V17M14 13h4"/>
-    </symbol>
-    <symbol id="sprout" viewBox="0 0 32 32">
-      <path d="M5 28h22M16 28V14h4v-4h4M16 20H8v-3H5v-4H3V9h7v3h3v3h3M16 16V8h3V5h10v6h-3v4h-3v2h-7"/>
-    </symbol>
-    <symbol id="pot" viewBox="0 0 32 32">
-      <path d="M5 16v8h3v4h16v-4h3v-8M1 16h30M7 12h18M11 8V5h2V2M19 8V5h2V2"/>
-    </symbol>
-    <symbol id="fish" viewBox="0 0 32 32">
-      <path d="M3 10h3v3h3v2h2v-4h4V8h9v3h3v3h3v4h-3v3h-3v3h-9v-3h-4v-4H9v2H6v3H3zM21 14h2M16 8V5h5v3"/>
-    </symbol>
-  </svg>
-
-  <header class="site-header">
-    <div class="bar">
-      <a class="brand" href="#top" aria-label="Delirium">
-        <svg class="pagoda" aria-hidden="true"><use href="#pagoda"></use></svg>
-        <img src="img/logo.webp" width="715" height="291" alt="Delirium">
-      </a>
-      <nav>
-        <a href="#world" data-t="nav_world">Світ</a>
-        <a href="#life" data-t="nav_life">Дім</a>
-        <a href="#fight" data-t="nav_fight">Бої</a>
-        <a href="#trailer" data-t="nav_trailer">Трейлер</a>
-      </nav>
-      <div class="languages" role="group" data-t-label="language" aria-label="Мова">
-        <button type="button" data-lang="uk" aria-pressed="true">UA</button>
-        <button type="button" data-lang="en" aria-pressed="false">EN</button>
-      </div>
-      <a class="button compact" data-download href="https://github.com/deliriumsandbox-ctrl/TgMpuMD-IuEkf_gf3i3.tH8-gf/releases/download/launcher/DeliriumLauncher.exe">
-        <svg class="icon" aria-hidden="true"><use href="#save"></use></svg><span data-t="download">Скачати</span>
-      </a>
-    </div>
-  </header>
+<body>
+  <div class="languages" role="group" data-t-label="language" aria-label="Мова">
+    <button type="button" class="strip" data-lang="uk" aria-pressed="true"><span>UA</span></button>
+    <button type="button" class="strip" data-lang="en" aria-pressed="false"><span>EN</span></button>
+  </div>
 
   <main>
-    <section class="hero">
-      <img class="vista" src="img/hero.webp" srcset="img/hero-960.webp 960w, img/hero.webp 1920w"
-              sizes="(max-width: 740px) 110vh, 120vw" width="1920" height="1080" fetchpriority="high" alt="">
-      <div class="sky" aria-hidden="true"></div>
-      <div class="hero-content">
+    <i class="anchor" id="top" style="--at: 0"></i>
+    <i class="anchor" id="world" style="--at: 1"></i>
+    <i class="anchor" id="life" style="--at: 2"></i>
+    <i class="anchor" id="fight" style="--at: 3"></i>
+    <i class="anchor" id="path" style="--at: 4"></i>
+    <i class="anchor" id="friends" style="--at: 5"></i>
+    <i class="anchor" id="trailer" style="--at: 6"></i>
+    <i class="anchor" id="download" style="--at: 7"></i>
+
+    <section class="stage title" data-stage="top">
+      <div class="inside">
+        <img class="frame shown" src="img/hero.webp" srcset="img/hero-960.webp 960w, img/hero.webp 1920w" sizes="max(100vw, 178vh)" width="1920" height="1080" fetchpriority="high" alt="">
         <h1><img src="img/logo.webp" width="715" height="291" alt="Delirium"></h1>
-        <div class="trim" aria-hidden="true"><svg class="jewel" aria-hidden="true"><use href="#jewel"></use></svg></div>
-        <p class="lead" data-t="lead">Воксельне виживання. Трохи Terraria, трохи Minecraft і багато сянься.</p>
-        <div class="actions">
-          <a class="button primary" data-download href="https://github.com/deliriumsandbox-ctrl/TgMpuMD-IuEkf_gf3i3.tH8-gf/releases/download/launcher/DeliriumLauncher.exe">
-            <svg class="icon" aria-hidden="true"><use href="#windows"></use></svg><span data-t="download_windows">Скачати для Windows</span>
-          </a>
-          <a class="button secondary" href="#trailer">
-            <svg class="icon" aria-hidden="true"><use href="#play"></use></svg><span data-t="watch">Трейлер</span>
-          </a>
-        </div>
-        <p class="build" data-t="build">Альфа · Windows 64-bit · безкоштовно</p>
-      </div>
-      <div class="edges" aria-hidden="true">
-        <svg class="corner" aria-hidden="true"><use href="#corner"></use></svg><svg class="corner" aria-hidden="true"><use href="#corner"></use></svg>
-        <svg class="corner" aria-hidden="true"><use href="#corner"></use></svg><svg class="corner" aria-hidden="true"><use href="#corner"></use></svg>
-      </div>
-      <a class="down" href="#world" data-t-label="nav_world" aria-label="Світ">
-        <svg width="46" height="38" viewBox="0 0 46 38" aria-hidden="true">
-          <path fill="none" stroke="currentColor" stroke-width="1.5" d="M1 10h7v4h5l10 10 10-10h5v-4h7M14 23l9 9 9-9"/>
-          <path fill="currentColor" d="M18 10l5-5 5 5-5 5z"/>
-        </svg>
-      </a>
-    </section>
-
-    <section id="world" class="world section">
-      <div class="wrap">
-        <div class="intro">
-          <h2 data-t="world_title">Куди тебе занесе</h2>
-          <p data-t="world_text">По дюнах тут ходять під вітрилом. А їздову акулу можна виростити вдома, в акваріумі.</p>
-        </div>
-        <div class="places">
-          <figure class="picture reveal">
-            <img src="img/sakura.webp" srcset="img/sakura-960.webp 960w, img/sakura.webp 1920w"
-              sizes="(max-width: 680px) 94vw, 56vw" width="1920" height="1080" loading="lazy" alt="">
-            <figcaption data-t="place_sakura">Сакура</figcaption>
-          </figure>
-          <figure class="picture reveal">
-            <img src="img/desert-ship.webp" srcset="img/desert-ship-960.webp 960w, img/desert-ship.webp 1920w"
-              sizes="(max-width: 680px) 94vw, 56vw" width="1920" height="1080" loading="lazy" alt="">
-            <figcaption data-t="place_desert">Пустеля</figcaption>
-          </figure>
-          <figure class="picture reveal">
-            <img src="img/horde.webp" srcset="img/horde-960.webp 960w, img/horde.webp 1920w"
-              sizes="(max-width: 680px) 94vw, 56vw" width="1920" height="1080" loading="lazy" alt="">
-            <figcaption data-t="place_snow">Сніги</figcaption>
-          </figure>
-          <figure class="picture reveal">
-            <img src="img/castle.webp" srcset="img/castle-960.webp 960w, img/castle.webp 1920w"
-              sizes="(max-width: 680px) 94vw, 56vw" width="1920" height="1080" loading="lazy" alt="">
-            <figcaption data-t="place_castle">Замки</figcaption>
-          </figure>
+        <nav>
+          <ul>
+            <li><a class="strip" href="#world"><span data-t="world_title">Досліджуй</span></a></li>
+            <li><a class="strip" href="#life"><span data-t="life_title">Дім</span></a></li>
+            <li><a class="strip" href="#fight"><span data-t="nav_fight">Класи</span></a></li>
+            <li><a class="strip" href="#path"><span data-t="path_title">Культивація</span></a></li>
+            <li><a class="strip" href="#trailer"><span data-t="nav_trailer">Трейлер</span></a></li>
+          </ul>
+        </nav>
+        
+        <a class="get" href="https://github.com/deliriumsandbox-ctrl/TgMpuMD-IuEkf_gf3i3.tH8-gf/releases/download/launcher/DeliriumLauncher.exe">
+          <b><span data-t="download_windows">Скачати</span></b>
+          <small data-t="build">Безкоштовна альфа для Windows</small>
+        </a>
+        <div class="links">
+          <a href="https://www.tiktok.com/@delirium0789" aria-label="TikTok"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12.525.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.72 2.58-4.96 1.66-1.44 3.98-2.13 6.15-1.72.02 1.48-.04 2.96-.04 4.44-.99-.32-2.15-.23-3.02.37-.63.41-1.11 1.04-1.36 1.75-.21.51-.15 1.07-.14 1.61.24 1.64 1.82 3.02 3.5 2.87 1.12-.01 2.19-.66 2.77-1.61.19-.33.4-.67.41-1.06.1-1.79.06-3.57.07-5.36.01-4.03-.01-8.05.02-12.07z"/></svg></a>
+          <a href="https://www.instagram.com/delirium.roject" aria-label="Instagram"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7.0301.084c-1.2768.0602-2.1487.264-2.911.5634-.7888.3075-1.4575.72-2.1228 1.3877-.6652.6677-1.075 1.3368-1.3802 2.127-.2954.7638-.4956 1.6365-.552 2.914-.0564 1.2775-.0689 1.6882-.0626 4.947.0062 3.2586.0206 3.6671.0825 4.9473.061 1.2765.264 2.1482.5635 2.9107.308.7889.72 1.4573 1.388 2.1228.6679.6655 1.3365 1.0743 2.1285 1.38.7632.295 1.6361.4961 2.9134.552 1.2773.056 1.6884.069 4.9462.0627 3.2578-.0062 3.668-.0207 4.9478-.0814 1.28-.0607 2.147-.2652 2.9098-.5633.7889-.3086 1.4578-.72 2.1228-1.3881.665-.6682 1.0745-1.3378 1.3795-2.1284.2957-.7632.4966-1.636.552-2.9124.056-1.2809.0692-1.6898.063-4.948-.0063-3.2583-.021-3.6668-.0817-4.9465-.0607-1.2797-.264-2.1487-.5633-2.9117-.3084-.7889-.72-1.4568-1.3876-2.1228C21.2982 1.33 20.628.9208 19.8378.6165 19.074.321 18.2017.1197 16.9244.0645 15.6471.0093 15.236-.005 11.977.0014 8.718.0076 8.31.0215 7.0301.0839m.1402 21.6932c-1.17-.0509-1.8053-.2453-2.2287-.408-.5606-.216-.96-.4771-1.3819-.895-.422-.4178-.6811-.8186-.9-1.378-.1644-.4234-.3624-1.058-.4171-2.228-.0595-1.2645-.072-1.6442-.079-4.848-.007-3.2037.0053-3.583.0607-4.848.05-1.169.2456-1.805.408-2.2282.216-.5613.4762-.96.895-1.3816.4188-.4217.8184-.6814 1.3783-.9003.423-.1651 1.0575-.3614 2.227-.4171 1.2655-.06 1.6447-.072 4.848-.079 3.2033-.007 3.5835.005 4.8495.0608 1.169.0508 1.8053.2445 2.228.408.5608.216.96.4754 1.3816.895.4217.4194.6816.8176.9005 1.3787.1653.4217.3617 1.056.4169 2.2263.0602 1.2655.0739 1.645.0796 4.848.0058 3.203-.0055 3.5834-.061 4.848-.051 1.17-.245 1.8055-.408 2.2294-.216.5604-.4763.96-.8954 1.3814-.419.4215-.8181.6811-1.3783.9-.4224.1649-1.0577.3617-2.2262.4174-1.2656.0595-1.6448.072-4.8493.079-3.2045.007-3.5825-.006-4.848-.0608M16.953 5.5864A1.44 1.44 0 1 0 18.39 4.144a1.44 1.44 0 0 0-1.437 1.4424M5.8385 12.012c.0067 3.4032 2.7706 6.1557 6.173 6.1493 3.4026-.0065 6.157-2.7701 6.1506-6.1733-.0065-3.4032-2.771-6.1565-6.174-6.1498-3.403.0067-6.156 2.771-6.1496 6.1738M8 12.0077a4 4 0 1 1 4.008 3.9921A3.9996 3.9996 0 0 1 8 12.0077"/></svg></a>
+          <a href="https://discord.gg/DdpywVTuX5" aria-label="Discord"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.317 4.3698a19.7913 19.7913 0 00-4.8851-1.5152.0741.0741 0 00-.0785.0371c-.211.3753-.4447.8648-.6083 1.2495-1.8447-.2762-3.68-.2762-5.4868 0-.1636-.3933-.4058-.8742-.6177-1.2495a.077.077 0 00-.0785-.037 19.7363 19.7363 0 00-4.8852 1.515.0699.0699 0 00-.0321.0277C.5334 9.0458-.319 13.5799.0992 18.0578a.0824.0824 0 00.0312.0561c2.0528 1.5076 4.0413 2.4228 5.9929 3.0294a.0777.0777 0 00.0842-.0276c.4616-.6304.8731-1.2952 1.226-1.9942a.076.076 0 00-.0416-.1057c-.6528-.2476-1.2743-.5495-1.8722-.8923a.077.077 0 01-.0076-.1277c.1258-.0943.2517-.1923.3718-.2914a.0743.0743 0 01.0776-.0105c3.9278 1.7933 8.18 1.7933 12.0614 0a.0739.0739 0 01.0785.0095c.1202.099.246.1981.3728.2924a.077.077 0 01-.0066.1276 12.2986 12.2986 0 01-1.873.8914.0766.0766 0 00-.0407.1067c.3604.698.7719 1.3628 1.225 1.9932a.076.076 0 00.0842.0286c1.961-.6067 3.9495-1.5219 6.0023-3.0294a.077.077 0 00.0313-.0552c.5004-5.177-.8382-9.6739-3.5485-13.6604a.061.061 0 00-.0312-.0286zM8.02 15.3312c-1.1825 0-2.1569-1.0857-2.1569-2.419 0-1.3332.9555-2.4189 2.157-2.4189 1.2108 0 2.1757 1.0952 2.1568 2.419 0 1.3332-.9555 2.4189-2.1569 2.4189zm7.9748 0c-1.1825 0-2.1569-1.0857-2.1569-2.419 0-1.3332.9554-2.4189 2.1569-2.4189 1.2108 0 2.1757 1.0952 2.1568 2.419 0 1.3332-.946 2.4189-2.1568 2.4189Z"/></svg></a>
+          <a href="https://www.youtube.com/@delirium.sandbox" aria-label="YouTube"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg></a>
         </div>
       </div>
     </section>
 
-    <section id="life" class="life section">
-      <div class="wrap">
-        <div class="trim" aria-hidden="true"><svg class="jewel" aria-hidden="true"><use href="#jewel"></use></svg></div>
-        <div class="intro">
-          <h2 data-t="life_title">Побут теж є</h2>
-          <p data-t="life_text">Набігався по печерах? Вдома теж є чим зайнятись.</p>
-        </div>
-        <div class="activities reveal">
-          <div class="activity current">
-            <button type="button" disabled>
-              <svg class="activity-icon" aria-hidden="true"><use href="#house"></use></svg>
-              <strong data-t="life_build">Будуй</strong>
-              <span data-t="life_build_text">Спершу хатина, щоб пережити ніч. Потім чомусь виходить ціле містечко.</span>
-            </button>
-            <div class="picture frame">
-              <img src="img/house.webp" srcset="img/house-960.webp 960w, img/house.webp 1920w"
-              sizes="(max-width: 900px) 94vw, 60vw" width="1920" height="1080" loading="lazy" data-t-alt="life_build" alt="Будуй">
-            </div>
-          </div>
-          <div class="activity">
-            <button type="button" disabled>
-              <svg class="activity-icon" aria-hidden="true"><use href="#sprout"></use></svg>
-              <strong data-t="life_grow">Вирощуй</strong>
-              <span data-t="life_grow_text">Посадив, дочекався, зібрав. Голодним уже не ляжеш.</span>
-            </button>
-            <div class="picture frame">
-              <img src="img/farm.webp" srcset="img/farm-960.webp 960w, img/farm.webp 1920w"
-              sizes="(max-width: 900px) 94vw, 60vw" width="1920" height="1080" loading="lazy" data-t-alt="life_grow" alt="Вирощуй">
-            </div>
-          </div>
-          <div class="activity">
-            <button type="button" disabled>
-              <svg class="activity-icon" aria-hidden="true"><use href="#pot"></use></svg>
-              <strong data-t="life_cook">Готуй</strong>
-              <span data-t="life_cook_text">Береш ніж і ріжеш сам, просто на дошці.</span>
-            </button>
-            <div class="picture frame">
-              <img src="img/cooking.webp" srcset="img/cooking-960.webp 960w, img/cooking.webp 1920w"
-              sizes="(max-width: 900px) 94vw, 60vw" width="1920" height="1080" loading="lazy" data-t-alt="life_cook" alt="Готуй">
-            </div>
-          </div>
-          <div class="activity">
-            <button type="button" disabled>
-              <svg class="activity-icon" aria-hidden="true"><use href="#fish"></use></svg>
-              <strong data-t="life_fish">Рибаль</strong>
-              <span data-t="life_fish_text">Без наживки не клює. Зате іноді витягуєш рибу, більшу за себе.</span>
-            </button>
-            <div class="picture frame">
-              <img src="img/fishing.webp" srcset="img/fishing-960.webp 960w, img/fishing.webp 1920w"
-              sizes="(max-width: 900px) 94vw, 60vw" width="1920" height="1080" loading="lazy" data-t-alt="life_fish" alt="Рибаль">
-            </div>
-          </div>
+    <section class="stage" data-stage="world">
+      <div class="inside">
+        <img class="frame shown" src="img/explore-forest.webp" srcset="img/explore-forest-960.webp 960w, img/explore-forest.webp 1920w" sizes="max(100vw, 178vh)" width="1920" height="1080" loading="lazy" alt="">
+        <img class="frame" src="img/desert-ship.webp" srcset="img/desert-ship-960.webp 960w, img/desert-ship.webp 1920w" sizes="max(100vw, 178vh)" width="1920" height="1080" loading="lazy" alt="">
+        <img class="frame" src="img/explore-jungle.webp" srcset="img/explore-jungle-960.webp 960w, img/explore-jungle.webp 1920w" sizes="max(100vw, 178vh)" width="1920" height="1080" loading="lazy" alt="">
+        <img class="frame" src="img/explore-snow.webp" srcset="img/explore-snow-960.webp 960w, img/explore-snow.webp 1920w" sizes="max(100vw, 178vh)" width="1920" height="1080" loading="lazy" alt="">
+        <div class="menu">
+          <h2><span data-t="world_title">Досліджуй</span></h2>
+          <ul>
+            <li><button type="button" class="strip" aria-pressed="true"><span data-t="place_forest">Ліс</span></button></li>
+            <li><button type="button" class="strip" aria-pressed="false"><span data-t="place_desert">Пустеля</span></button></li>
+            <li><button type="button" class="strip" aria-pressed="false"><span data-t="place_jungle">Джунглі</span></button></li>
+            <li><button type="button" class="strip" aria-pressed="false"><span data-t="place_snow">Сніг</span></button></li>
+          </ul>
         </div>
       </div>
     </section>
 
-    <section id="fight" class="fight">
-      <figure class="boss reveal">
-        <img src="img/uranus.webp" srcset="img/uranus-960.webp 960w, img/uranus.webp 1920w"
-              sizes="(max-width: 740px) 160vw, 100vw" width="1920" height="1080" loading="lazy" data-t-alt="boss_name" alt="Уран">
-        <figcaption>
-          <strong data-t="boss_name">Уран</strong>
-          <span data-t="boss_text">Гостей не любить.</span>
-        </figcaption>
-      </figure>
-      <div class="wrap">
-        <div class="intro">
-          <h2 data-t="fight_title">Є чим відбиватися</h2>
-          <p data-t="fight_text">Можна рубати урановим ланцюговим мечем, а можна закидати ворога покерними фішками. Клас міняєш просто посеред бою.</p>
-        </div>
-        <div class="battle reveal">
-          <div class="picture"><img src="img/arena.webp" srcset="img/arena-960.webp 960w, img/arena.webp 1920w"
-              sizes="(max-width: 680px) 94vw, 50vw" width="1920" height="1080" loading="lazy" alt=""></div>
-          <div class="picture"><img src="img/dragon.webp" srcset="img/dragon-960.webp 960w, img/dragon.webp 1920w"
-              sizes="(max-width: 680px) 94vw, 50vw" width="1920" height="1080" loading="lazy" alt=""></div>
-        </div>
-        <ul class="facts">
-          <li><strong>120+</strong><span data-t="fact_mobs">істот</span></li>
-          <li><strong>75+</strong><span data-t="fact_weapons">видів зброї</span></li>
-          <li><strong>60+</strong><span data-t="fact_armor">частин броні</span></li>
-          <li><strong>180+</strong><span data-t="fact_blocks">блоків</span></li>
-        </ul>
-      </div>
-    </section>
-
-    <div class="stories wrap">
-      <section class="story">
-        <div class="intro">
-          <h2 data-t="path_title">Культивація</h2>
-          <p data-t="path_text">Сідаєш на килимок, збираєш ці, вариш пілюлі та йдеш на прорив. Потім прилітає небесна кара. Усе як у сянься.</p>
-        </div>
-        <div class="picture frame reveal">
-          <img src="img/formation.webp" srcset="img/formation-960.webp 960w, img/formation.webp 1920w"
-              sizes="(max-width: 800px) 94vw, 55vw" width="1920" height="1080" loading="lazy" data-t-alt="path_title" alt="Культивація">
-        </div>
-      </section>
-      <section class="story">
-        <div class="intro">
-          <h2 data-t="friends_title">Клич друзів</h2>
-          <p data-t="friends_text">Пускай їх у свій світ і грайте командою. Скін малюєш сам, вуха й хвіст теж можна. А в редакторі емоцій придумаєш власний танець.</p>
-        </div>
-        <div class="picture frame reveal">
-          <img src="img/emote.webp" srcset="img/emote-960.webp 960w, img/emote.webp 1920w"
-              sizes="(max-width: 800px) 94vw, 55vw" width="1920" height="1080" loading="lazy" data-t-alt="friends_title" alt="Клич друзів">
-        </div>
-      </section>
-    </div>
-
-    <section id="trailer" class="trailer section">
-      <div class="wrap">
-        <div class="trim" aria-hidden="true"><svg class="jewel" aria-hidden="true"><use href="#jewel"></use></svg></div>
-        <h2 data-t="trailer_title">Хвилина гри</h2>
-        <div class="player frame reveal">
-          <video controls preload="none" width="1280" height="720" src="img/trailer.mp4"
-            data-t-label="trailer_title" aria-label="Хвилина гри"></video>
-          <button type="button" class="poster picture" hidden data-t-label="trailer_play" aria-label="Увімкнути трейлер">
-            <img src="img/dusk.webp" srcset="img/dusk-960.webp 960w, img/dusk.webp 1920w"
-              sizes="100vw" width="1920" height="1080" loading="lazy" alt="">
-            <svg class="icon" aria-hidden="true"><use href="#play"></use></svg>
-          </button>
+    <section class="stage" data-stage="life">
+      <div class="inside">
+        <img class="frame shown" src="img/life-build.webp" srcset="img/life-build-960.webp 960w, img/life-build.webp 1920w" sizes="max(100vw, 178vh)" width="1920" height="1080" loading="lazy" alt="">
+        <img class="frame" src="img/life-grow.webp" srcset="img/life-grow-960.webp 960w, img/life-grow.webp 1920w" sizes="max(100vw, 178vh)" width="1920" height="1080" loading="lazy" alt="">
+        <img class="frame" src="img/life-cook.webp" srcset="img/life-cook-960.webp 960w, img/life-cook.webp 1920w" sizes="max(100vw, 178vh)" width="1920" height="1080" loading="lazy" alt="">
+        <img class="frame" src="img/life-fish.webp" srcset="img/life-fish-960.webp 960w, img/life-fish.webp 1920w" sizes="max(100vw, 178vh)" width="1920" height="1080" loading="lazy" alt="">
+        <div class="menu">
+          <h2><span data-t="life_title">Дім</span></h2>
+          <ul>
+            <li><button type="button" class="strip" aria-pressed="true"><span data-t="life_build">Будуй</span></button><p class="more" data-t="life_build_text">Спершу хатина, щоб пережити ніч. Потім чомусь виходить ціле містечко.</p></li>
+            <li><button type="button" class="strip" aria-pressed="false"><span data-t="life_grow">Вирощуй</span></button><p class="more" data-t="life_grow_text">Посадив, дочекався, зібрав. Голодним уже не ляжеш.</p></li>
+            <li><button type="button" class="strip" aria-pressed="false"><span data-t="life_cook">Готуй</span></button><p class="more" data-t="life_cook_text">Якщо втомився, відпочинь на кухні.</p></li>
+            <li><button type="button" class="strip" aria-pressed="false"><span data-t="life_fish">Рибаль</span></button><p class="more" data-t="life_fish_text">Завжди буде розмір, яким можна похвалитися.</p></li>
+          </ul>
         </div>
       </div>
     </section>
 
-    <section id="download" class="download section">
-      <img class="dawn" src="img/sun-wheel.webp" srcset="img/sun-wheel-960.webp 960w, img/sun-wheel.webp 1920w"
-              sizes="100vw" width="1920" height="1080" loading="lazy" alt="">
-      <div class="wrap">
-        <div class="start">
-          <div class="intro">
-            <h2 data-t="start_title">Заходь</h2>
-            <p data-t="start_text">Це альфа, тож щось точно зламається. Знайшов баг - пиши в Discord.</p>
-          </div>
-          <ol>
-            <li><span aria-hidden="true">1</span><span data-t="step_1">Скачай лаунчер</span></li>
-            <li><span aria-hidden="true">2</span><span data-t="step_2">Відкрий його, гру він поставить сам</span></li>
-            <li><span aria-hidden="true">3</span><span data-t="step_3">Грай</span></li>
-          </ol>
-          <a class="button primary" data-download href="https://github.com/deliriumsandbox-ctrl/TgMpuMD-IuEkf_gf3i3.tH8-gf/releases/download/launcher/DeliriumLauncher.exe">
-            <svg class="icon" aria-hidden="true"><use href="#windows"></use></svg><span data-t="download_windows">Скачати для Windows</span>
-          </a>
-          <p class="build" data-t="build">Альфа · Windows 64-bit · безкоштовно</p>
+    <section class="stage" data-stage="fight">
+      <div class="inside">
+        <img class="frame shown" src="img/fight-warrior.webp" srcset="img/fight-warrior-960.webp 960w, img/fight-warrior.webp 1920w" sizes="max(100vw, 178vh)" width="1920" height="1080" loading="lazy" alt="">
+        <img class="frame" src="img/fight-archer.webp" srcset="img/fight-archer-960.webp 960w, img/fight-archer.webp 1920w" sizes="max(100vw, 178vh)" width="1920" height="1080" loading="lazy" alt="">
+        <img class="frame" src="img/fight-mage.webp" srcset="img/fight-mage-960.webp 960w, img/fight-mage.webp 1920w" sizes="max(100vw, 178vh)" width="1920" height="1080" loading="lazy" alt="">
+        <img class="frame" src="img/fight-summoner.webp" srcset="img/fight-summoner-960.webp 960w, img/fight-summoner.webp 1920w" sizes="max(100vw, 178vh)" width="1920" height="1080" loading="lazy" alt="">
+        <div class="menu">
+          <h2><span data-t="fight_title">4 класи на вибір</span></h2>
+          <ul>
+            <li><button type="button" class="strip" aria-pressed="true"><span data-t="class_warrior">Воїн</span></button></li>
+            <li><button type="button" class="strip" aria-pressed="false"><span data-t="class_ranger">Стрілець</span></button></li>
+            <li><button type="button" class="strip" aria-pressed="false"><span data-t="class_mage">Маг</span></button></li>
+            <li><button type="button" class="strip" aria-pressed="false"><span data-t="class_summoner">Призивач</span></button></li>
+          </ul>
         </div>
       </div>
     </section>
+
+    <section class="stage" data-stage="path">
+      <div class="inside">
+        <img class="frame shown" src="img/path-formation.webp" srcset="img/path-formation-960.webp 960w, img/path-formation.webp 1920w" sizes="max(100vw, 178vh)" width="1920" height="1080" loading="lazy" alt="">
+        <img class="frame" src="img/path-mat.webp" srcset="img/path-mat-960.webp 960w, img/path-mat.webp 1920w" sizes="max(100vw, 178vh)" width="1920" height="1080" loading="lazy" alt="">
+        <img class="frame" src="img/path-sword.webp" srcset="img/path-sword-960.webp 960w, img/path-sword.webp 1920w" sizes="max(100vw, 178vh)" width="1920" height="1080" loading="lazy" alt="">
+        <img class="frame" src="img/path-storm.webp" srcset="img/path-storm-960.webp 960w, img/path-storm.webp 1920w" sizes="max(100vw, 178vh)" width="1920" height="1080" loading="lazy" alt="">
+        <img class="frame" src="img/path-cauldron.webp" srcset="img/path-cauldron-960.webp 960w, img/path-cauldron.webp 1920w" sizes="max(100vw, 178vh)" width="1920" height="1080" loading="lazy" alt="">
+        <div class="menu">
+          <h2><span data-t="path_title">Культивація</span></h2>
+          <ul>
+            <li><button type="button" class="strip" aria-pressed="true"><span data-t="path_formation">Формація</span></button></li>
+            <li><button type="button" class="strip" aria-pressed="false"><span data-t="path_mat">Медитація</span></button></li>
+            <li><button type="button" class="strip" aria-pressed="false"><span data-t="path_sword">Політ на мечі</span></button></li>
+            <li><button type="button" class="strip" aria-pressed="false"><span data-t="path_storm">Небесна кара</span></button></li>
+            <li><button type="button" class="strip" aria-pressed="false"><span data-t="path_cauldron">Казан</span></button></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="stage" data-stage="friends">
+      <div class="inside">
+        <img class="frame shown" src="img/friends-solo.webp" srcset="img/friends-solo-960.webp 960w, img/friends-solo.webp 1920w" sizes="max(100vw, 178vh)" width="1920" height="1080" loading="lazy" alt="">
+        <img class="frame" src="img/friends.webp" srcset="img/friends-960.webp 960w, img/friends.webp 1920w" sizes="max(100vw, 178vh)" width="1920" height="1080" loading="lazy" alt="">
+        <img class="frame" src="img/friends-server.webp" srcset="img/friends-server-960.webp 960w, img/friends-server.webp 1920w" sizes="max(100vw, 178vh)" width="1920" height="1080" loading="lazy" alt="">
+        <div class="menu">
+          <h2><span data-t="friends_title">Грай як хочеш</span></h2>
+          <ul>
+            <li><button type="button" class="strip" aria-pressed="true"><span data-t="friends_solo">Грай сам</span></button></li>
+            <li><button type="button" class="strip" aria-pressed="false"><span data-t="friends_coop">Ко-оп</span></button></li>
+            <li><button type="button" class="strip" aria-pressed="false"><span data-t="friends_server">Створюй власний сервер</span></button></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+
+    <section class="stage" data-stage="trailer">
+      <div class="inside">
+        <video controls preload="none" width="1280" height="720" poster="img/dusk.webp" src="img/trailer.mp4" data-t-label="nav_trailer" aria-label="Трейлер"></video>
+        <button type="button" class="strip play" hidden><span data-t="trailer_play">Дивитись трейлер</span></button>
+      </div>
+    </section>
+
+    <section class="stage title" data-stage="download">
+      <div class="inside">
+        <img class="frame shown" src="img/sun-wheel.webp" srcset="img/sun-wheel-960.webp 960w, img/sun-wheel.webp 1920w" sizes="max(100vw, 178vh)" width="1920" height="1080" loading="lazy" alt="">
+        <a class="get" href="https://github.com/deliriumsandbox-ctrl/TgMpuMD-IuEkf_gf3i3.tH8-gf/releases/download/launcher/DeliriumLauncher.exe">
+          <b><span data-t="download_windows">Скачати</span></b>
+          <small data-t="build">Безкоштовна альфа для Windows</small>
+        </a>
+        <div class="links">
+          <a href="https://www.tiktok.com/@delirium0789" aria-label="TikTok"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12.525.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.72 2.58-4.96 1.66-1.44 3.98-2.13 6.15-1.72.02 1.48-.04 2.96-.04 4.44-.99-.32-2.15-.23-3.02.37-.63.41-1.11 1.04-1.36 1.75-.21.51-.15 1.07-.14 1.61.24 1.64 1.82 3.02 3.5 2.87 1.12-.01 2.19-.66 2.77-1.61.19-.33.4-.67.41-1.06.1-1.79.06-3.57.07-5.36.01-4.03-.01-8.05.02-12.07z"/></svg></a>
+          <a href="https://www.instagram.com/delirium.roject" aria-label="Instagram"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7.0301.084c-1.2768.0602-2.1487.264-2.911.5634-.7888.3075-1.4575.72-2.1228 1.3877-.6652.6677-1.075 1.3368-1.3802 2.127-.2954.7638-.4956 1.6365-.552 2.914-.0564 1.2775-.0689 1.6882-.0626 4.947.0062 3.2586.0206 3.6671.0825 4.9473.061 1.2765.264 2.1482.5635 2.9107.308.7889.72 1.4573 1.388 2.1228.6679.6655 1.3365 1.0743 2.1285 1.38.7632.295 1.6361.4961 2.9134.552 1.2773.056 1.6884.069 4.9462.0627 3.2578-.0062 3.668-.0207 4.9478-.0814 1.28-.0607 2.147-.2652 2.9098-.5633.7889-.3086 1.4578-.72 2.1228-1.3881.665-.6682 1.0745-1.3378 1.3795-2.1284.2957-.7632.4966-1.636.552-2.9124.056-1.2809.0692-1.6898.063-4.948-.0063-3.2583-.021-3.6668-.0817-4.9465-.0607-1.2797-.264-2.1487-.5633-2.9117-.3084-.7889-.72-1.4568-1.3876-2.1228C21.2982 1.33 20.628.9208 19.8378.6165 19.074.321 18.2017.1197 16.9244.0645 15.6471.0093 15.236-.005 11.977.0014 8.718.0076 8.31.0215 7.0301.0839m.1402 21.6932c-1.17-.0509-1.8053-.2453-2.2287-.408-.5606-.216-.96-.4771-1.3819-.895-.422-.4178-.6811-.8186-.9-1.378-.1644-.4234-.3624-1.058-.4171-2.228-.0595-1.2645-.072-1.6442-.079-4.848-.007-3.2037.0053-3.583.0607-4.848.05-1.169.2456-1.805.408-2.2282.216-.5613.4762-.96.895-1.3816.4188-.4217.8184-.6814 1.3783-.9003.423-.1651 1.0575-.3614 2.227-.4171 1.2655-.06 1.6447-.072 4.848-.079 3.2033-.007 3.5835.005 4.8495.0608 1.169.0508 1.8053.2445 2.228.408.5608.216.96.4754 1.3816.895.4217.4194.6816.8176.9005 1.3787.1653.4217.3617 1.056.4169 2.2263.0602 1.2655.0739 1.645.0796 4.848.0058 3.203-.0055 3.5834-.061 4.848-.051 1.17-.245 1.8055-.408 2.2294-.216.5604-.4763.96-.8954 1.3814-.419.4215-.8181.6811-1.3783.9-.4224.1649-1.0577.3617-2.2262.4174-1.2656.0595-1.6448.072-4.8493.079-3.2045.007-3.5825-.006-4.848-.0608M16.953 5.5864A1.44 1.44 0 1 0 18.39 4.144a1.44 1.44 0 0 0-1.437 1.4424M5.8385 12.012c.0067 3.4032 2.7706 6.1557 6.173 6.1493 3.4026-.0065 6.157-2.7701 6.1506-6.1733-.0065-3.4032-2.771-6.1565-6.174-6.1498-3.403.0067-6.156 2.771-6.1496 6.1738M8 12.0077a4 4 0 1 1 4.008 3.9921A3.9996 3.9996 0 0 1 8 12.0077"/></svg></a>
+          <a href="https://discord.gg/DdpywVTuX5" aria-label="Discord"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.317 4.3698a19.7913 19.7913 0 00-4.8851-1.5152.0741.0741 0 00-.0785.0371c-.211.3753-.4447.8648-.6083 1.2495-1.8447-.2762-3.68-.2762-5.4868 0-.1636-.3933-.4058-.8742-.6177-1.2495a.077.077 0 00-.0785-.037 19.7363 19.7363 0 00-4.8852 1.515.0699.0699 0 00-.0321.0277C.5334 9.0458-.319 13.5799.0992 18.0578a.0824.0824 0 00.0312.0561c2.0528 1.5076 4.0413 2.4228 5.9929 3.0294a.0777.0777 0 00.0842-.0276c.4616-.6304.8731-1.2952 1.226-1.9942a.076.076 0 00-.0416-.1057c-.6528-.2476-1.2743-.5495-1.8722-.8923a.077.077 0 01-.0076-.1277c.1258-.0943.2517-.1923.3718-.2914a.0743.0743 0 01.0776-.0105c3.9278 1.7933 8.18 1.7933 12.0614 0a.0739.0739 0 01.0785.0095c.1202.099.246.1981.3728.2924a.077.077 0 01-.0066.1276 12.2986 12.2986 0 01-1.873.8914.0766.0766 0 00-.0407.1067c.3604.698.7719 1.3628 1.225 1.9932a.076.076 0 00.0842.0286c1.961-.6067 3.9495-1.5219 6.0023-3.0294a.077.077 0 00.0313-.0552c.5004-5.177-.8382-9.6739-3.5485-13.6604a.061.061 0 00-.0312-.0286zM8.02 15.3312c-1.1825 0-2.1569-1.0857-2.1569-2.419 0-1.3332.9555-2.4189 2.157-2.4189 1.2108 0 2.1757 1.0952 2.1568 2.419 0 1.3332-.9555 2.4189-2.1569 2.4189zm7.9748 0c-1.1825 0-2.1569-1.0857-2.1569-2.419 0-1.3332.9554-2.4189 2.1569-2.4189 1.2108 0 2.1757 1.0952 2.1568 2.419 0 1.3332-.946 2.4189-2.1568 2.4189Z"/></svg></a>
+          <a href="https://www.youtube.com/@delirium.sandbox" aria-label="YouTube"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg></a>
+        </div>
+      </div>
+    </section>
+
   </main>
 
-  <footer>
-    <div class="trim" aria-hidden="true"><svg class="jewel" aria-hidden="true"><use href="#jewel"></use></svg></div>
-    <p class="social">
-      <a href="https://discord.gg/DdpywVTuX5">Discord</a>
-      <a href="https://www.tiktok.com/@delirium0789">TikTok</a>
-    </p>
-    <p data-t="footer">Усі кадри зняті в грі.</p>
-  </footer>
 </body>
 </html>
